@@ -11,16 +11,13 @@
 .up_icon_container {
   width: fit-content;
   margin: 20px auto;
-  animation-name: floating;
-  animation-duration: 2.5s;
-  animation-iteration-count: infinite;
-  animation-timing-function: ease-in-out;
+  animation: floating 2.5s ease-in-out infinite;
 }
 
 @keyframes floating {
   0% { transform: translate(0, 0); }
   50% { transform: translate(0, 7px); }
-  100% { transform: translate(0, -0); }
+  100% { transform: translate(0, 0); }
 }
 
 .title {
@@ -52,9 +49,100 @@
 
 .icon_container {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  gap: 15px;
+  gap: 10px;
   margin-top: 30px;
+}
+
+.social_button {
+  border-radius: 50%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  outline: none;
+  width: 70px;
+  height: 70px;
+  text-decoration: none;
+}
+
+.social_inner {
+  font-size: 2.3rem;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(100% - 2px);
+  height: calc(100% - 2px);
+  border-radius: 100%;
+  background: #fff;
+  text-align: center;
+}
+
+.social_button svg {
+  position: relative;
+  z-index: 1;
+  transition: 0.3s;
+  height: 40%;
+  width: 40%;
+}
+
+.social_button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: block;
+  width: 0;
+  height: 0;
+  border-radius: 100%;
+  transition: 0.3s;
+}
+
+.social_button:focus,
+.social_button:hover {
+  color: #fff;
+  text-decoration: none;
+}
+
+.social_button:focus::after,
+.social_button:hover::after {
+  width: 100%;
+  height: 100%;
+  margin-left: -50%;
+}
+
+.github {
+  color: #6e5494;
+}
+
+.github::after {
+  background: #6e5494;
+}
+
+.linkedin {
+  color: #0077b5;
+}
+
+.linkedin::after {
+  background: #0077b5;
+}
+
+.instagram {
+  color: #e4405f;
+}
+
+.instagram::after {
+  background: #e4405f;
+}
+
+.codepen {
+  color: #212121;
+}
+
+.codepen::after {
+  background: #212121;
 }
 
 .overlay {
@@ -64,16 +152,12 @@
 
 .up_overlay {
   border: none;
+  background: transparent;
 }
 
 .overlay:hover,
 .overlay:active {
   cursor: pointer;
-}
-
-.up_overlay:hover,
-.up_overlay:active {
-  background-color: transparent;
 }
 
 .icon,
@@ -129,40 +213,32 @@
 .a {
   font-size: 0.75rem;
   color: #dfe7f3;
-  font-family: 'Montserrat Alternates', sans-serif;
+  font-family: "Montserrat Alternates", sans-serif;
   position: relative;
   padding-bottom: 1.8px;
 }
 
-.a::before {
-  content: "";
-  position: absolute;
-  width: 0;
-  height: 1px;
-  display: inline-block;
-  left: 50%;
-  bottom: 0;
-  background-color: #b1bcdc;
-  transition: 0.3s;
-}
-
+.a::before,
 .a::after {
   content: "";
   position: absolute;
   width: 0;
   height: 1px;
-  display: inline-block;
-  right: 50%;
   bottom: 0;
   background-color: #b1bcdc;
   transition: 0.3s;
 }
 
-.a:hover::after {
-  width: 50%;
+.a::before {
+  left: 50%;
 }
 
-.a:hover::before {
+.a::after {
+  right: 50%;
+}
+
+.a:hover::before,
+.a:hover::after {
   width: 50%;
 }
 
