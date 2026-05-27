@@ -97,12 +97,12 @@ const Work = () => {
               exit={{ opacity: 0, scale: 0.9, x: '-50%', y: '-50%' }}
               transition={{ type: 'spring', damping: 25, stiffness: 250 }}
             >
-              <button
-                type="button"
-                className={style.close_btn}
-                onClick={handlePopupClose}
-              >
-                ×
+              <button 
+                className={style.close_btn} 
+                onClick={() => setOpen(false)}>
+                  <span>
+                    Back
+                  </span>
               </button>
 
               <img
