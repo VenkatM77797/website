@@ -21,80 +21,75 @@ const social = [
 
 const technologies = [
   {
-  stack: ['languages', 'all'],
-  name: 'TypeScript',
-  icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg',
-},
-{
-  stack: ['languages', 'all'],
-  name: 'SQL',
-  icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg',
-},
-{
-  stack: ['frameworks', 'all'],
-  name: 'Node.js',
-  icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg',
-},
-{
-  stack: ['frameworks', 'all'],
-  name: 'Next.js',
-  icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg',
-},
-{
-  stack: ['frameworks', 'all'],
-  name: 'NestJS',
-  icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg',
-},
-{
-  stack: ['frameworks', 'all'],
-  name: 'Express.js',
-  icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg',
-},
-{
-  stack: ['tools', 'all'],
-  name: 'Prisma',
-  icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg',
-},
-{
-  stack: ['tools', 'all'],
-  name: 'pandas',
-  icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg',
-},
-{
-  stack: ['tools', 'all'],
-  name: 'Streamlit',
-  icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg',
-},
-{
-  stack: ['tools', 'all'],
-  name: 'Power BI',
-  icon: 'https://img.icons8.com/?size=100&id=qYfwpsRXEcpc&format=png&color=000000',
-},
-{
-  stack: ['tools', 'all'],
-  name: 'Excel',
-  icon: 'https://img.icons8.com/?size=100&id=117561&format=png&color=000000',
-},
-{
-  stack: ['tools', 'all'],
-  name: 'Figma',
-  icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg',
-},
-{
-  stack: ['languages', 'all'],
-  name: 'SCSS',
-  icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg',
-},
-{
-  stack: ['tools', 'all'],
-  name: 'npm',
-  icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg',
-},
-{
-  stack: ['tools', 'all'],
-  name: 'Vite',
-  icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg',
-},
+    stack: ['frontend', 'all'],
+    name: 'TypeScript',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg',
+  },
+  {
+    stack: ['database', 'all'],
+    name: 'SQL',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg',
+  },
+  {
+    stack: ['backend', 'all'],
+    name: 'Node.js',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg',
+  },
+  {
+    stack: ['frontend', 'backend', 'all'],
+    name: 'Next.js',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg',
+  },
+  {
+    stack: ['backend', 'all'],
+    name: 'NestJS',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg',
+  },
+  {
+    stack: ['backend', 'all'],
+    name: 'Express.js',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg',
+  },
+  {
+    stack: ['database', 'backend', 'all'],
+    name: 'Prisma',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg',
+  },
+  {
+    stack: ['tools', 'all'],
+    name: 'Pandas',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg',
+  },
+  {
+    stack: ['tools', 'frontend', 'all'],
+    name: 'Streamlit',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg',
+  },
+  {
+    stack: ['tools', 'all'],
+    name: 'Power BI',
+    icon: 'https://img.icons8.com/?size=100&id=qYfwpsRXEcpc&format=png&color=000000',
+  },
+  {
+    stack: ['tools', 'all'],
+    name: 'Excel',
+    icon: 'https://img.icons8.com/?size=100&id=117561&format=png&color=000000',
+  },
+  {
+    stack: ['tools', 'frontend', 'all'],
+    name: 'Figma',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg',
+  },
+  {
+    stack: ['tools', 'all'],
+    name: 'npm',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg',
+  },
+  {
+    stack: ['tools', 'frontend', 'all'],
+    name: 'Vite',
+    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg',
+  },
 ];
 
 const projects = [
