@@ -4,7 +4,7 @@ import style from './styles/work.module.css';
 import SectionWrapper from '../hoc';
 import { projects } from '../constants';
 import { fadeIn, textVariant } from '../utils/motion';
-import Popup from './Popup';
+
 
 const Work = () => {
   const [isOpen, setOpen] = useState(false);
@@ -56,10 +56,62 @@ const Work = () => {
       </div>
       {/* Popup Window */}
       <AnimatePresence>
-        {isOpen && (
-          <Popup handleClose={handlePopupClose} project={selectedProject} />
-        )}
-      </AnimatePresence>
+      {isOpen && (
+        <>
+          <motion.div
+            className={style.backdrop}
+            onClick={handlePopupClose}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+          />
+
+          <motion.aside
+            className={style.side_panel}
+            initial={{ opacity: 0, scale: 0.9, x: '-50%', y: '-50%' }}
+            animate={{ opacity: 1, scale: 1, x: '-50%', y: '-50%' }}
+            exit={{ opacity: 0, scale: 0.9, x: '-50%', y: '-50%' }}
+            transition={{ type: 'spring', damping: 25, stiffness: 250 }}
+          >
+            <button
+              type="button"
+              className={style.close_btn}
+              onClick={handlePopupClose}
+            >
+              ×
+            </button>
+
+            <img
+              src={selectedProject.img}
+              alt={selectedProject.name}
+              className={style.panel_img}
+            />
+
+            <div className={style.panel_content}>
+              <h2>{selectedProject.name}</h2>
+
+              <div className={style.panel_tech}>
+                {selectedProject.tech.map((tech) => (
+                  <span key={tech}>#{tech}</span>
+                ))}
+              </div>
+
+              <p>{selectedProject.desc}</p>
+
+              <div className={style.panel_links}>
+                <a href={selectedProject.source_link} target="_blank" rel="noreferrer">
+                  Source Code
+                </a>
+
+                <a href={selectedProject.live_link} target="_blank" rel="noreferrer">
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </motion.aside>
+        </>
+      )}
+    </AnimatePresence>
     </div>
   );
 };
