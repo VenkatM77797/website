@@ -23,7 +23,7 @@ const socialLinks = [
   {
     id: 3,
     name: "LinkedIn",
-    url: "#",
+    url: "https://www.linkedin.com/in/venkat-mandarapu/",
     Icon: FaLinkedinIn,
     className: "linkedin",
   },
@@ -79,7 +79,7 @@ const Footer = () => (
 
     <abbr title="Source Code" className={style.p}>
       <a
-        href="https://github.com/VenkatM77797"
+        href="https://github.com/VenkatM77797/website"
         target="_blank"
         className={style.a}
         rel="noreferrer"
